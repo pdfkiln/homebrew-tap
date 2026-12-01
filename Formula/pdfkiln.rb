@@ -1,13 +1,13 @@
 class Pdfkiln < Formula
   desc "Drop-in replacement for wkhtmltopdf, powered by Chromium"
   homepage "https://pdfkiln.org"
-  version "1.5.0"
+  version "1.5.1"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/pdfkiln/pdfkiln/releases/download/1.5.0/pdfkiln-1.5.0-macos-arm64.tar.gz"
-      sha256 "33f56cd5805f0c95f19d6a8dbf4679e40f706007903a573c67103ceb9e97c854"
+      url "https://github.com/pdfkiln/pdfkiln/releases/download/1.5.1/pdfkiln-1.5.1-macos-arm64.tar.gz"
+      sha256 "dc18818392b0ec66fa34a1e9d6cab929510cd09f9917b7a046e69f9e47b1a6a2"
     end
   end
 
